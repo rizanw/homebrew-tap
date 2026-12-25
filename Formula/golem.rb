@@ -4,8 +4,8 @@
 class Golem < Formula
   desc "Keep an Apple Silicon Mac awake as an always-on home server"
   homepage "https://github.com/rizanw/golem"
-  url "https://github.com/rizanw/golem/releases/download/v0.1.0/golem-0.1.0-arm64.tar.gz"
-  sha256 "a03d421ad800cd37e1c9a48c51dc550c0d754cb0f2bf5c24b5e75d92225dd3fd"
+  url "https://github.com/rizanw/golem/releases/download/v0.1.1/golem-0.1.1-arm64.tar.gz"
+  sha256 "2ca3c46f003405aa471b0f51f1260caf11247eadffd728693123cf830357763b"
   license "Apache-2.0"
 
   depends_on arch: :arm64
